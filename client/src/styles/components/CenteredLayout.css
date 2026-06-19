@@ -1,0 +1,11 @@
+.centered-layout {
+    display: flex;
+    justify-content: center; /* vertical axis */
+    align-items: center; /* horizontal axis */
+    min-height: 100vh; /* widen to full screen */
+    width: 100%;
+}
+
+.authentication-card {
+    max-width: 400px;
+}

@@ -1,0 +1,153 @@
+.file-list {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Растягиваем на всю доступную высоту */
+    overflow-y: auto; /* Включаем скролл */
+    gap: 10px; /* Отступы между карточками */
+    padding-right: 4px; /* Место под скроллбар */
+}
+
+.file-list-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #888;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+/* Остальные стили (.file-card и т.д.) оставьте без изменений */
+
+.file-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px;
+
+    border: 1px solid lightgrey;
+    background-color: white;
+}
+
+.file-card__header {
+    display: flex;
+    align-items: flex-start;
+}
+
+.file-card__header svg {
+    flex-shrink: 0;
+    color: var(--color-primary);
+}
+
+.file-card__info {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-card__name {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.file-card__meta {
+    font-size: 13px;
+    color: #888;
+}
+
+.file-card__tags {
+    display: flex;
+    float: left;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.file-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 6px;
+    border-radius: 100px;
+    font-size: 13px;
+}
+
+.file-tag.level-1 {
+    background-color: rgba(90, 136, 244, 0.15);
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+}
+
+.file-tag.level-2 {
+    background-color: rgba(244, 121, 90, 0.15);
+    color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+}
+
+.file-tag.level-3 {
+    background-color: rgba(90, 200, 150, 0.15);
+    color: #5AC896;
+    border: 1px solid #5AC896;
+}
+
+.file-tag.level-4 {
+    background-color: rgba(200, 150, 90, 0.15);
+    color: #C8965A;
+    border: 1px solid #C8965A;
+}
+
+.file-tag.level-5 {
+    background-color: rgba(150, 90, 200, 0.15);
+    color: #965AC8;
+    border: 1px solid #965AC8;
+}
+
+.file-tag__confidence {
+    font-size: 11px;
+    opacity: 0.8;
+    font-weight: 400;
+}
+
+.file-card__actions {
+    display: flex;
+    height: 40px;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+.file-action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    border-radius: 100px;
+    border: 2px solid var(--color-primary);
+    background: transparent;
+    color: var(--color-primary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.file-action-btn:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.file-action-btn--danger {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.file-action-btn--danger:hover {
+    background-color: var(--color-accent);
+    color: white;
+}
+
+.file-list-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #888;
+    font-size: 15px;
+}

@@ -1,0 +1,16 @@
+.card {
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 32px;
+    gap: 20px;
+
+    background-color: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+}

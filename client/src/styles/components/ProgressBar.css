@@ -1,0 +1,12 @@
+.progress-bar__wrapper {
+    margin: 10px 0 10px 0;
+}
+
+.progress-bar {
+    width: 100%;
+    accent-color: var(--color-primary);
+}
+
+    .progress-bar__statistics {
+        font-size: 14px;
+    }

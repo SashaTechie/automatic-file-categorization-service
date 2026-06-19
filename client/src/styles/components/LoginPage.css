@@ -1,0 +1,18 @@
+@import "../animations.css";
+
+.login-page {
+    background: cornflowerblue;
+    /*background: linear-gradient(180deg, var(--color-primary), var(--color-accent));
+    background-size: 400% 400%;
+    animation: gradient 7s ease infinite;*/
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-page__buttons-stack {
+    justify-content: space-between;
+}

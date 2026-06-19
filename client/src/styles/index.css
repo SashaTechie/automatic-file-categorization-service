@@ -1,0 +1,50 @@
+/*
+    Сброс параметров по умолчанию
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root {
+    height: 100%;
+}
+
+body {
+    background-color: var(--bg-page);
+    font-family: "Google Sans", sans-serif;
+}
+
+svg.lucide {
+    display: block;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+/*
+    Глобальные переменные
+*/
+:root {
+    --color-primary: #5A88F4;
+    --color-accent: #F4795A;
+
+    --bg-page: #e5e5e5;
+    --bg-border-page: #e5e5e5;
+    --bg-shadow-border-page: black;
+}
+
+/*
+    Стили по умолчанию
+*/
+.page {
+    height: 100%;
+}
+
+.error-message {
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 10px;
+}

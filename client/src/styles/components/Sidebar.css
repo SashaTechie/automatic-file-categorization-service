@@ -1,0 +1,25 @@
+.sidebar {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 24px;
+    background-color: white;
+    border-right: 1px solid lightgray;
+    overflow: hidden; /* Фиксируем ширину и высоту */
+}
+
+.sidebar__stack {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto; /* Включаем скролл для содержимого сайдбара */
+}
+
+/* Скрываем скроллбар для эстетики (опционально) */
+.sidebar__stack::-webkit-scrollbar {
+    width: 4px;
+}
+.sidebar__stack::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
